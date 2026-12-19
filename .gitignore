@@ -1,0 +1,17 @@
+# Derleme ciktilari
+*.o
+*.obj
+*.exe
+*.out
+freertos_demo
+Debug/
+Release/
+
+# STM32CubeIDE / Eclipse (ileride gercek karta gecilirse)
+.metadata/
+.settings/
+
+# Isletim sistemi / editor dosyalari
+.DS_Store
+Thumbs.db
+*.swp
